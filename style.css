@@ -1,0 +1,45 @@
+.bir { 
+    height: 70px;
+     width: 300px; 
+     background-color: black;
+    margin: auto;
+text-align: center;
+color: rgb(255, 255, 255);}
+body { background-color: rgb(3, 107, 73);}
+.ikki { 
+    margin: auto;
+    margin-top: 20px;
+    width: 900px;
+    height: 550px;
+     background-color: black   ;
+    border: 10px solid red;
+}
+
+.a{
+    width: 800px;
+    height: 200px;
+    background: #1FE8B7;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+   margin: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
